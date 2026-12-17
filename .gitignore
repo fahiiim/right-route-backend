@@ -315,5 +315,8 @@ docs/
 production.env
 .deploy.env
 staticfiles/
-config.bat
 node_modules
+
+# restored: rules the malware removed
+.env
+.vscode/*
